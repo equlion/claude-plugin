@@ -1,0 +1,20 @@
+{
+  "name": "equlion",
+  "version": "1.0.0",
+  "description": "Equlion company forecasts in Claude: search listed companies, read their forecast financial statements, DCF valuation and credit score, compare companies, and forecast your own companies after connecting your Equlion account.",
+  "author": {
+    "name": "Equlion",
+    "email": "info@equlion.com",
+    "url": "https://equlion.com"
+  },
+  "homepage": "https://equlion.com",
+  "keywords": [
+    "finance",
+    "forecast",
+    "valuation",
+    "credit",
+    "financial-statements"
+  ],
+  "privacyPolicyUrl": "https://equlion.com/privacy",
+  "license": "MIT"
+}

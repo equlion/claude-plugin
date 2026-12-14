@@ -1,0 +1,17 @@
+{
+  "name": "equlion",
+  "owner": {
+    "name": "Equlion",
+    "email": "info@equlion.com"
+  },
+  "description": "Equlion's company forecasts in Claude: financial statement forecasts, DCF valuations and credit scores for listed companies, and forecasts of your own companies.",
+  "plugins": [
+    {
+      "name": "equlion",
+      "source": "./plugins/equlion",
+      "description": "Equlion connector plus a skill that teaches Claude to read Equlion forecasts correctly.",
+      "version": "1.0.0",
+      "category": "finance"
+    }
+  ]
+}

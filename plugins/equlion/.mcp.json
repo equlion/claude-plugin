@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "equlion": {
+      "type": "http",
+      "url": "https://mcp.equlion.com/mcp"
+    }
+  }
+}
