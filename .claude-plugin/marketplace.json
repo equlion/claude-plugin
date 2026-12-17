@@ -10,7 +10,7 @@
       "name": "equlion",
       "source": "./plugins/equlion",
       "description": "Equlion connector plus a skill that teaches Claude to read Equlion forecasts correctly.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "finance"
     }
   ]

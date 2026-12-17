@@ -1,6 +1,6 @@
 {
   "name": "equlion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Equlion company forecasts in Claude: search listed companies, read their forecast financial statements, DCF valuation and credit score, compare companies, and forecast your own companies after connecting your Equlion account.",
   "author": {
     "name": "Equlion",

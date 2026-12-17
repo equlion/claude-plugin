@@ -26,8 +26,9 @@ DCF model and scores their credit. Its tools come from the `equlion` MCP server.
   the user asks for quarters or months and the company lists that frequency.
 - `get_company_statements` returns filed periods, the base period and forecast periods. Ask for `history` when the
   user wants more past years.
-- The account tools (`list_my_companies`, `list_watchlists`, `get_my_forecast`, `run_forecast`) need the user's
-  Equlion account. The first call makes Claude show a Connect button; after the user signs in, call the tool again.
+- Every tool needs the user's Equlion account (free sign-up at equlion.com). The first call makes Claude show a
+  Connect button; after the user signs in, call the tool again. The account tools (`list_my_companies`,
+  `list_watchlists`, `get_my_forecast`, `run_forecast`) work on the user's own companies.
 - `get_my_forecast` and `run_forecast` run the forecast engine and take a few seconds (the first run of the day can
   take up to half a minute). Nothing is saved to the account.
 

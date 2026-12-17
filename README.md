@@ -23,12 +23,14 @@ Then ask, for example:
 - "What is Equlion's five-year forecast for Apple?"
 - "Compare the credit scores of Akbank, Garanti and Yapı Kredi."
 - "Which macro assumptions are behind Siemens' forecast?"
-- "Show the forecast of my company on Equlion." (asks you to connect your Equlion account)
-- "Forecast this company from these three years of statements." (asks you to connect your Equlion account)
+- "Show the forecast of my company on Equlion."
+- "Forecast this company from these three years of statements."
+
+The first question asks you to connect your Equlion account (see below).
 
 ## Tools
 
-Without an account (what equlion.com shows a signed-out visitor):
+Listed companies:
 
 | Tool | What it returns |
 |---|---|
@@ -38,7 +40,7 @@ Without an account (what equlion.com shows a signed-out visitor):
 | `get_macro_assumptions` | the GDP, inflation, exchange rate, interest rate and oil path of the forecast |
 | `compare_companies` | the same indicators for two to five companies side by side |
 
-With your Equlion account:
+Your own companies:
 
 | Tool | What it returns |
 |---|---|
@@ -47,11 +49,11 @@ With your Equlion account:
 | `get_my_forecast` | the forecast of one of your companies from its saved inputs |
 | `run_forecast` | a forecast from statement figures you give, e.g. for a private company |
 
-All tools only read. Forecasts you run through Claude are not saved to your account.
+Every tool needs your Equlion account (free sign-up at [equlion.com](https://equlion.com)). All tools only read. Forecasts you run through Claude are not saved to your account.
 
 ## Connecting your account
 
-The first time Claude calls an account tool it shows a **Connect** button. It opens a page on `mcp.equlion.com` where
+The first time Claude calls an Equlion tool it shows a **Connect** button. It opens a page on `mcp.equlion.com` where
 you sign in with your Equlion e-mail and password and allow Claude to:
 
 - see your companies, their saved inputs and forecasts, and your watchlists;
